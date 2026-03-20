@@ -1,0 +1,120 @@
+/* TO-DO */
+* {
+    padding: 0;
+    margin: 0;
+    font-family: arial;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(229, 228, 228);
+    overflow-x: hidden;
+}
+
+footer {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  margin-bottom: 10px;
+}
+
+#content {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  justify-content: center;
+  gap: 9px;
+  margin: 15px;
+}
+
+.movie-box {
+  background-color: #ffffff;
+  width: 200px;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 40px;
+  padding-top: 13px;
+  box-shadow: 0 4px 10px #cfcfcf;
+}
+
+.movie-title {
+  justify-content: center;
+  font: bold 18px arial, sans-serif;
+  background-color: #ffffff;
+  padding: 7px;
+}
+
+.movie-info {
+  padding: 5px;
+  font: 14px arial, sans-serif;
+  background-color: #ffffff;
+}
+
+.movie-box img {
+  width: 75%;
+  border-radius: 8px;
+}
+
+.title {
+  width: auto;
+  font: bold 33px arial, sans-serif;
+  color: #ffffff;
+  text-align: center;
+  margin: 0px;
+  padding: 35px;
+  background-color: #1b344b;
+}
+
+.search {
+  width: auto;
+  display: flex;
+  justify-content: center;
+  margin: 0px;
+  padding: 20px;
+  background-color: #223c54;
+}
+
+/* pagination shiii */
+.pagination {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+}
+
+.pagination li {
+  margin: 0 5px;
+}
+
+#pageNumbers {
+  padding: 6px 12px;
+}
+
+#prevButton, #nextButton {
+  text-decoration: none;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  background-color: rgb(70, 144, 218);
+  color: #ffffff;
+  border-radius: 5px;
+}
+
+select {
+  width: 160px;
+  height: 35px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+input {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 160px;
+    height: 35px;
+    padding: 5px 10px;
+    margin-right: 10px;
+    border-radius: 5px;
+    border: none;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ToDO -->
+    <div class="main">
+        <div>
+            <header class="title">Movie Explorer</header>
+        </div>
+        <div class="search">
+            <form action="/search" method="get" role="search">
+                <input type="search" id="query" name="q" placeholder="Search for a movie...">
+            </form>
+            <select name="sort" id="sort">
+                <option value="">Sort By</option>
+                <option value="release_date.asc">Release Date (Asc)</option>
+                <option value="release_date.desc">Release Date (Desc)</option>
+                <option value="vote_average.asc">Rating (Asc)</option>
+                <option value="vote_average.desc">Rating (Desc)</option>
+            </select>
+        </div>
+    </div>
+    <div id="content"></div>
+    <footer>
+        <nav aria-label="Page nav">
+            <ul class="pagination">
+                <li><a href="#" id="prevButton">Previous</a></li>
+                <li><span id="pageNumbers">Page 1 of ?</span></li>
+                <li><a href="#" id="nextButton">Next</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
